@@ -95,12 +95,12 @@ ending. It was a **2.5-year time skip**: two founders, two branches, growing sep
 purpose, each proving the model on their own terms.
 
 I lead **VOIDX** — half of PX, not a side project and not a sub-brand. The other half runs
-under **Hawk**. The recombination is already planned: not a merger back into the old shape,
+under **Pash**. The recombination is already planned: not a merger back into the old shape,
 but a **third variant** — the version that only exists because both halves grew up first.
 
 | | branch | lead | state |
 |---|---|---|---|
-| `I` | PX — first branch | **Hawk** | growing independently |
+| `I` | PX — first branch | **Pash** | growing independently |
 | `II` | **VOIDX** — second branch | **VOID** | growing independently · 50% of PX |
 | `III` | PX · III | both | planned recombination |
 
