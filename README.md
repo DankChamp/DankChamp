@@ -99,22 +99,6 @@ and job. A separate second brain is planned to connect them without collapsing t
 
 ---
 
-### <samp>04 · deep cuts</samp>
-
-**Emma — four tiers, one local brain.** A request is routed through working, episodic,
-semantic and archive memory before it reaches tools or a model. Context survives sessions
-without stuffing the whole history into a prompt.
-
-**Nebula — package management that can undo itself.** GTK 4 talks to XBPS, every transaction
-is paired with a Waypoint/Btrfs snapshot, and a bad upgrade becomes a rollback instead of a
-rebuild.
-
-**VOID OSINT — the transcript is the source of truth.** Multiple models can read a source,
-but none of them gets to be the authority on what it said. Every claim stays anchored to the
-transcript; the tooling is Python 3.11+, uv, strict mypy, and an offline-safe test suite.
-
----
-
 ### <samp>05 · stack</samp>
 
 ```txt
