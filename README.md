@@ -99,22 +99,37 @@ and job. A separate second brain is planned to connect them without collapsing t
 
 ---
 
+### <samp>04 · deep cuts</samp>
+
+**Emma — four tiers, one local brain.** A request is routed through working, episodic,
+semantic and archive memory before it reaches tools or a model. Context survives sessions
+without stuffing the whole history into a prompt.
+
+**Nebula — package management that can undo itself.** GTK 4 talks to XBPS, every transaction
+is paired with a Waypoint/Btrfs snapshot, and a bad upgrade becomes a rollback instead of a
+rebuild.
+
+**VOID OSINT — the transcript is the source of truth.** Multiple models can read a source,
+but none of them gets to be the authority on what it said. Every claim stays anchored to the
+transcript; the tooling is Python 3.11+, uv, strict mypy, and an offline-safe test suite.
+
+---
+
 ### <samp>05 · stack</samp>
 
-i know a lot but these are the ones i prefer
-
 ```txt
-languages   Python · Rust · TypeScript · Bash · HTML/CSS
-systems     Void Linux · runit · XBPS · glibc · GTK 4 · Docker
-ai          Ollama · local LLMs · tool calling · agents · RAG
-backend     FastAPI · SQLite · Supabase · Firebase · json · RestAPI
-frontend    HTMX · WebRTC · HTML/CSS
+languages   Python · Rust · JavaScript · TypeScript · Bash · SQL · HTML/CSS · PHP
+systems     Void Linux · runit · XBPS · glibc · GTK 4 · Btrfs · Docker
+ai          Ollama · local LLMs · tool calling · agents · RAG · ChromaDB · ONNX · Vosk · Piper
+backend     FastAPI · SQLAlchemy · SQLite · Postgres · Supabase · Firebase · Node.js
+frontend    Astro · Tailwind · HTMX · WebRTC · HTML/CSS
 hardware    ThinkPad T490 · ESP32 · Arduino · Raspberry Pi · LoRa
 ```
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-0A0D0E?style=flat-square&logo=python&logoColor=8AF5C0" />
   <img src="https://img.shields.io/badge/Rust-0A0D0E?style=flat-square&logo=rust&logoColor=8AF5C0" />
+  <img src="https://img.shields.io/badge/JavaScript-0A0D0E?style=flat-square&logo=javascript&logoColor=8AF5C0" />
   <img src="https://img.shields.io/badge/TypeScript-0A0D0E?style=flat-square&logo=typescript&logoColor=8AF5C0" />
   <img src="https://img.shields.io/badge/Bash-0A0D0E?style=flat-square&logo=gnubash&logoColor=8AF5C0" />
   <img src="https://img.shields.io/badge/Void_Linux-0A0D0E?style=flat-square&logo=linux&logoColor=8AF5C0" />
@@ -122,6 +137,7 @@ hardware    ThinkPad T490 · ESP32 · Arduino · Raspberry Pi · LoRa
   <img src="https://img.shields.io/badge/FastAPI-0A0D0E?style=flat-square&logo=fastapi&logoColor=8AF5C0" />
   <img src="https://img.shields.io/badge/Supabase-0A0D0E?style=flat-square&logo=supabase&logoColor=8AF5C0" />
   <img src="https://img.shields.io/badge/Ollama-0A0D0E?style=flat-square&logo=ollama&logoColor=8AF5C0" />
+  <img src="https://img.shields.io/badge/Astro-0A0D0E?style=flat-square&logo=astro&logoColor=8AF5C0" />
   <img src="https://img.shields.io/badge/HTMX-0A0D0E?style=flat-square&logo=htmx&logoColor=8AF5C0" />
 </p>
 
@@ -207,6 +223,26 @@ but a **third variant** — the version that only exists because both halves gre
 **On the air right now:** the VOIDX branch of PX, the planned PX · III recombination,
 modeldoctor, the VOID OSINT workspace, and the local-first agent ecosystem running on one
 ThinkPad instead of a rented server.
+
+---
+
+### <samp>09 · this site</samp>
+
+The portfolio is a scroll-driven Astro site. The hero parallaxes, sections reveal as they
+enter the viewport, skill meters animate in place, the systems wall moves horizontally with
+vertical scroll, and the stack runs as a marquee. No animation libraries — just
+`IntersectionObserver`, `requestAnimationFrame`, CSS transforms and a `prefers-reduced-motion`
+fallback that turns the whole thing into a static vertical page.
+
+```bash
+npm install
+npm run dev       # local dev
+npm run build     # static build to dist/
+npm run preview   # preview the build
+```
+
+Deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
+The contribution snake is generated separately by `.github/workflows/snake.yml`.
 
 ---
 
