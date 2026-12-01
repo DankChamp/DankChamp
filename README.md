@@ -227,6 +227,7 @@ ThinkPad instead of a rented server.
 ---
 
 
+
 <p align="center">`.
 
   <a href="https://dankchamp.github.io/void"><img alt="portfolio" src="https://img.shields.io/badge/read-the%20long%20version-8AF5C0?style=for-the-badge&labelColor=0A0D0E" /></a>
