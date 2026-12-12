@@ -225,6 +225,7 @@ the second brain to connect Emma, Luna, and Aqua without collapsing them.
 
 ---
 
+
 <p align="center">
   <a href="https://px-void.github.io/void"><img alt="portfolio" src="https://img.shields.io/badge/read-the%20long%20version-8AF5C0?style=for-the-badge&labelColor=0A0D0E" /></a>
   <a href="https://github.com/PX-VOID?tab=repositories"><img alt="repos" src="https://img.shields.io/badge/browse-repositories-0A0D0E?style=for-the-badge&labelColor=0A0D0E" /></a>
